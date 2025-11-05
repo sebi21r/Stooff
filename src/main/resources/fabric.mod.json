@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "stooff",
+	"version": "${version}",
+	"name": "Stooff",
+	"description": "Stooff is a Mod, that adds various stuff to Minecraft.",
+	"authors": [
+		"Sebi21r"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/stooff/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"sebi21r.stooff.Stooff"
+		],
+		"fabric-datagen": [
+			"sebi21r.stooff.StooffDataGenerator"
+		],
+        "client": [
+            "sebi21r.stooff.stooffClient"
+        ]
+	},
+	"mixins": [
+		"stooff.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
